@@ -1,0 +1,23 @@
+/* ─── Global CSS ─────────────────────────────────────────────────────────── */
+
+/* Keyframe animations */
+@keyframes fadeIn   { from { opacity:0; transform:translateY(8px) }  to { opacity:1; transform:translateY(0) } }
+@keyframes slideIn  { from { opacity:0; transform:translateX(-12px) } to { opacity:1; transform:translateX(0) } }
+@keyframes pulse    { 0%,100% { opacity:1 }  50% { opacity:0.4 } }
+@keyframes scanline { 0% { transform:translateY(-100%) } 100% { transform:translateY(100vh) } }
+@keyframes glow     { 0%,100% { box-shadow: 0 0 8px #00d4ff44 }  50% { box-shadow: 0 0 22px #00d4ff88 } }
+@keyframes alertPulse { 0%,100% { border-color: #ff475733 }  50% { border-color: #ff4757cc } }
+@keyframes spin     { to { transform:rotate(360deg) } }
+@keyframes progressBar { from { width:0 } }
+@keyframes barSlide { from { transform:translateX(-100%) } to { transform:translateX(250%) } }
+
+/* Input autofill fix */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #0a1220 inset !important;
+  -webkit-text-fill-color: #e8f4fd !important;
+  caret-color: #e8f4fd;
+}
+
+/* Button reset */
+button { cursor:pointer; font-family:inherit; }
+button:disabled { opacity:0.5; cursor:not-allowed; }
